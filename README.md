@@ -1,6 +1,6 @@
-# Cisco High-Availability Enterprise Network
+# Cisco Packet Tracer High-Availability Enterprise Network
 
-A Cisco Packet Tracer simulation of a resilient enterprise network designed to maintain connectivity during hardware failures while improving availability and Layer 2 performance.
+A CCNA-focused Cisco Packet Tracer project implementing an enterprise network with HSRP, EtherChannel, LACP/PAgP, VTP, VLANs, DHCP, and inter-VLAN routing for high availability and Layer 2 redundancy.
 
 ## Project Overview
 
