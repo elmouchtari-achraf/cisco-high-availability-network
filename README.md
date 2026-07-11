@@ -37,7 +37,7 @@ Connectivity tests succeeded, and routing-table analysis confirmed network conve
 
 ## Project Files
 
-- Cisco Packet Tracer `.pkt` file: [NEEDS INFO]
+- [Download the Cisco Packet Tracer project](project/cisco-high-availability-network.pkt)
 - Device configuration exports: [NEEDS INFO]
 
 ## Screenshots
@@ -52,9 +52,9 @@ Connectivity tests succeeded, and routing-table analysis confirmed network conve
 
 ## Setup and Run
 
-1. Install Cisco Packet Tracer: [NEEDS INFO]
-2. Open the project `.pkt` file: [NEEDS INFO]
-3. Start the simulation and run the documented connectivity tests: [NEEDS INFO]
+1. Install Cisco Packet Tracer. Required version: [NEEDS INFO]
+2. Download and open [`cisco-high-availability-network.pkt`](project/cisco-high-availability-network.pkt).
+3. Start the simulation and run the documented connectivity tests.
 
 ## Source
 
